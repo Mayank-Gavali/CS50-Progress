@@ -1,0 +1,1 @@
+# This is another data type in Python which is used to store decimal numbers. The data type is called "float" which is short for floating point numbers.
